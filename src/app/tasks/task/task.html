@@ -1,0 +1,10 @@
+<article>
+    <!-- <img [src]="'./assets/users/'+ avatar" alt=""> -->
+    <h2>{{tasks.title}}</h2>
+    <time>{{tasks.dueDate}}</time>
+    <p>{{tasks.summary}}</p>
+    <p class="actions">
+        <button (click)="onCompleteTask()">Completed</button>
+    </p>
+</article>
+
